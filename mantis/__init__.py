@@ -1,0 +1,1 @@
+"""AgentMantis teaching application."""

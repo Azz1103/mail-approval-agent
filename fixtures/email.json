@@ -1,0 +1,6 @@
+{
+  "message_id": "demo-001",
+  "subject": "HP-1042 补件请求",
+  "body": "您好，申请 HP-1042 需要补齐资料。\n补件：设备型号、安装日期\n谢谢。",
+  "fail_once": false
+}
